@@ -1,0 +1,15 @@
+stages:
+  train:
+    cmd: python -m src.cli train --train_csv data/train_example.csv --out_dir artifacts
+    deps:
+      - data/train_example.csv
+      - src/
+    outs:
+      - artifacts/model.joblib
+  predict:
+    cmd: python -m src.cli predict --input_csv data/train_example.csv --artifacts_dir artifacts --out_csv predictions.csv
+    deps:
+      - artifacts/model.joblib
+      - data/train_example.csv
+    outs:
+      - predictions.csv

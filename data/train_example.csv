@@ -1,0 +1,11 @@
+id,title,description,label,brand,price,image_path
+1,Adidas Originals,Кроссовки мужские,0,Adidas,7990,images/1.jpg
+2,Adibas Replica,Кроссовки "Adibas" топ-копия,1,Adibas,1990,images/2.jpg
+3,Nike Air,Оригинальные кроссовки Nike,0,Nike,8990,images/3.jpg
+4,Nike Like,Кроссовки Nike style,1,Nike,2490,images/4.jpg
+5,NoBrand,Дешевые кроссовки,1,,990,images/5.jpg
+6,Puma Classic,Кроссовки Puma оригинал,0,Puma,6990,images/6.jpg
+7,Puma Copy,Кроссовки Puma копия,1,Puma,1590,images/7.jpg
+8,Reebok,Reebok мужские кроссовки,0,Reebok,7990,images/8.jpg
+9,Reebok Style,Кроссовки Reebok style,1,Reebok,1790,images/9.jpg
+10,NoBrand2,Очень дешевые кроссовки,1,,790,images/10.jpg

@@ -1,0 +1,26 @@
+name: gpt-1
+
+services:
+  gpt1:
+    container_name: GPT-1
+    image: gpt-1
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    volumes:
+      - ./:/app             # относительный путь от файла compose.yaml
+    command: ["python","-m","src.cli","--help"]
+
+  api:
+    container_name: GPT-1-API
+    image: gpt-1
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: ["python","-m","uvicorn","api.app:app","--host","0.0.0.0","--port","8000"]
+    ports:
+      - "8000:8000"
